@@ -157,6 +157,9 @@ Each `.apc` file in [`examples/`](examples/) has a matching `.out` file with its
 | [`blocks.apc`](examples/blocks.apc) | Nested blocks, scope, and shadowing |
 | [`fizzbuzz.apc`](examples/fizzbuzz.apc) | The target FizzBuzz program: functions, `if` / `else if` / `else`, `while` |
 | [`fib.apc`](examples/fib.apc) | Recursion, calls before definitions, calls in expressions |
+| [`primes.apc`](examples/primes.apc) | A Boolean predicate and early returns inside a loop |
+| [`factorial.apc`](examples/factorial.apc) | A running product and a countdown |
+| [`gcd.apc`](examples/gcd.apc) | Updating two variables with a temporary remainder |
 | [`order.apc`](examples/order.apc) | Left-to-right argument and expression evaluation |
 
 ## Errors

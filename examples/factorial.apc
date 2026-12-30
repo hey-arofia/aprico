@@ -1,0 +1,9 @@
+fn main() {
+    var product = 1;
+    var n = 10;
+    while n > 1 {
+        product = product * n;
+        n = n - 1;
+    }
+    print(product);
+}
